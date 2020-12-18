@@ -6,10 +6,10 @@ The links in the sidebar will take you to the individual components of the repor
 
 * [Design and Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
 
-> Code Documentation
+* Code Documentation
 
-> Results and Conclusion
+* Results and Conclusion
 
-> link to Team Information
+* link to Team Information
 
 * [Presentation Slides](https://docs.google.com/presentation/d/1rszy7hYnRz5V2wqv3qF9BsCl97kGoesX7XnN4F9clUE/edit?usp=sharing)
