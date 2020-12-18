@@ -1,2 +1,2 @@
-amazing
+amazing \n
 ^ no u.
