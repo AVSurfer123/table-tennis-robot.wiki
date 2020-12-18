@@ -1,2 +1,3 @@
-amazing \n
+amazing
+
 ^ no u.
