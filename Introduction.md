@@ -1,4 +1,4 @@
-# Hi!
+## Hi!
 
 We set out to develop end-to-end software in the gazebo simulator which will control a KUKA KR5 arm to play a game of ping pong. 
 
@@ -7,7 +7,7 @@ would not be able to accommodate.
 
 ![Kuka KR5](https://scontent.xx.fbcdn.net/v/t1.15752-0/s417x417/131986211_1196290000786593_6202681216286104052_n.png?_nc_cat=110&ccb=2&_nc_sid=58c789&_nc_ohc=RJMih6hhYEUAX-3jneO&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=e136b686987da5f8da35a812f7b86a16&oe=6003E31F)
 
-_pictured above: the 6 DOF KUKA KR5 arm._
+_pictured above: the 6 DOF KUKA KR5 arm, converted into a model for our simulator_
 
 Why our project should be considered end-to-end is because our group had to write software for every aspect. Here is a list of what we accomplished on our way to develop the best ping pong player in the world.
 
