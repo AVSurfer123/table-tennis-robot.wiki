@@ -1,4 +1,4 @@
-## Table of Contents:
+## On this Page
 
 * [ROS and Gazebo Environment](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ros-and-gazebo-environment)
 * [Ball Detection](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ball-detection)
