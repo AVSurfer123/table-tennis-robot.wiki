@@ -11,9 +11,13 @@ But pictures speak louder than words: here is a video showing our results:
 
 The finished solution met all of our carefully-designed criteria, and we are happy with the results. 
 
-## DIFFICULTIES?
-
 During development we encountered a difficulty which prevented us from successfully actuating the KUKA KR5 arm to intercept the ball. Given we were working in a simulation environment, we modified the joint limits of the arm so it allowed us to move it appropriately. 
 
 The next steps beyond this project submission is to further develop the software to be more consistent more varieties of ball configurations, such as handling spin. Another potential idea which we would happily take on would be to set up another robot arm on the other side of the table and have these robot arms play each other. 
+
+## The Bigger Picture
+
+Robotics has often been touted as knowledge with the potential to change lives. Our project is an exploration into how an application of our robotics knowledge can be used to make people's lives happier and entertaining. One of the features we are working on last is integration of our software with a Joy-Con controller. This opens up the possibility for telepresence, a tool which we now find more useful than ever in the socially distanced times during which this report was written. By allowing the physically separated to interact as if they were together, we're taking our baby steps into developing a connected world. 
+ 
+
 
