@@ -14,7 +14,7 @@ We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuilt KUK
 
 ## Ball Velocity Filtering
 
-Now that we have an estimate of the ball's pose in world coordinates, we need to estimate the ball's velocity. At the same time, we can filter our position estimate by incorporating the dynamics of the ball falling. We tried using 2 different methods to solve this.
+Now that we have an estimate of the ball's pose in world coordinates, we need to estimate the ball's velocity during the trajectory. At the same time, we can filter our position estimate by incorporating the dynamics of the ball falling. We tried using 2 different methods to solve this.
 
 ### Exponential Moving Average
 
