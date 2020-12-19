@@ -1,4 +1,4 @@
-Hi!
+# Hi!
 
 We set out to develop end-to-end software in the gazebo simulator which will control a KUKA KR5 arm to play a game of ping pong. 
 
