@@ -1,3 +1,3 @@
 ![ashwin](https://media-exp1.licdn.com/dms/image/C5603AQGCOzLGxgBsAg/profile-displayphoto-shrink_200_200/0/1534963525974?e=1613606400&v=beta&t=-UMLDEOUWE-nRsi7wF7G-4k4JV4etbJGuUbgpabOKoE)
 
-![vincent](https://scontent.xx.fbcdn.net/v/t1.15752-0/s206x206/132044657_1057096281429483_5506934416069178304_n.jpg?_nc_cat=106&ccb=2&_nc_sid=58c789&_nc_ohc=hjdIivaahTwAX9lO-zw&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&tp=7&oh=146296201dcf0aaacbdf579adfcef892&oe=60023FAF)
+![vincent](https://www.facebook.com/messenger_media/?thread_id=3343499939038675&attachment_id=394988171719262&message_id=mid.%24gAAvg5T4sRdN8qegfB12eKLVHzeW_)
