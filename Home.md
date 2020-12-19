@@ -4,6 +4,8 @@ Hello! This is the report for our EECS 106A Final Project in Fall 2020.
 
 The links in the sidebar will take you to the individual components of the report.
 
+* [Our Team](https://github.com/AVSurfer123/table-tennis-robot/wiki/Our+Team)
+
 * [Design and Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
 
 * Code Documentation
@@ -14,4 +16,3 @@ The links in the sidebar will take you to the individual components of the repor
 
 * [Presentation Slides](https://docs.google.com/presentation/d/1rszy7hYnRz5V2wqv3qF9BsCl97kGoesX7XnN4F9clUE/edit?usp=sharing)
 
-* Meet the Team
