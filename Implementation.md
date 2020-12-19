@@ -67,10 +67,17 @@ The model will simulate the trajectory, and the points are then extrapolated to 
 
 ## Arm Controller
 
-Now that we know where the ball is going to be, we need to move the arm there. We use the standard [`ros_control`](http://wiki.ros.org/ros_control) framework to simulate the hardware interface on the robot. We use the `PositionJointInterface` along with a PID controller with manual gains to be able to set the position of any joint on the robot. However, controlling in joint space is not very useful so we need a way to convert this to Cartesian space. To do this, we use the [`MoveIt framework`](http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/index.html) to easily plan in Cartesian space. We used the MoveIt Setup Assistant to generate the boilerplate MoveIt files for our KR5 robot with the tool frame being our table tennis paddle, and is located in `kuka_kr5/kuka_moveit_config`. We hooked MoveIt up to `ros_control` by creating a `JointTrajectoryController` which is used in the backend move group to actuate the motors given a trajectory.
+Now that we know where the ball is going to be, we need to move the arm there. We use the standard [`ros_control`](http://wiki.ros.org/ros_control) framework to simulate the hardware interface on the robot. We use the `PositionJointInterface` along with a PID controller with manual gains to be able to set the position of any joint on the robot. However, controlling in joint space is not very useful so we need a way to convert this to Cartesian space. 
+
+To do this, we use the [`MoveIt framework`](http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/index.html) to easily plan in Cartesian space. MoveIt will combine a inverse kinematics(IK) solver with a motion planning algorithm to create trajectories in Cartesian space and then convert the trajectories to joint space, all while obeying scene constraints. We used the MoveIt Setup Assistant to generate the boilerplate MoveIt files for our KR5 robot with the tool frame being our table tennis paddle, and is located in `kuka_kr5/kuka_moveit_config`. We found that the TRAC IK solver is significantly better than the default KDL solver, and we also chose the RRTConnect planning algorithm. Importantly, we added the table as a box constraint so that the paddle would never hit the table during its trajectory. 
+
+Finally, we hooked MoveIt up to `ros_control` by creating a `JointTrajectoryController` which is used in the backend move group to actuate the motors given a planned trajectory. This is done through the [MoveGroupCommander Python API](http://docs.ros.org/en/kinetic/api/moveit_commander/html/classmoveit__commander_1_1move__group_1_1MoveGroupCommander.html), and in `kuka_kr5/planning/src/robot_controller.py`.
 
 ## Arm Trajectory Planner
 
+In order to increase trajectory velocity, we multiply the velocity of each waypoint by a user demanded motor speed. We execute the trajectory immediately after a good value of the ball state prediction is published. The paddle will then wait at the position where the ball would interfere with the imaginary plane. 
+
+Given the predicted position and velocity of the ball, we manually tune the function that calculates the hit back pose of the paddle. The hit back trajectory is a simple straight line normal to the outward direction of the paddle, with distance and velocity also tune from the predicted state of the ball. The trajectory planned by the MoveIt Planner has a feature that stores the duration of moving. Once the system time reaches the predicted time stamp of the ball minus the trajectory duration, we execute the hit back trajectory to hit the ball back.
 
 ## Ball Spawner
 
