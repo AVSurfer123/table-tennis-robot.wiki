@@ -14,7 +14,7 @@ Additionally to help clarify our priorities, we drew out a logic flow diagram fo
 
 Once we knew what the logic flow looked like, the next step was to figure out how to break down the codebase into nodes and topics. The general rule of thumb is there should be only one point of failure within each node. If there is enough potential for a bug which will warrant a topic for debugging, it should be a component by itself. This is modeled after some production systems in the industry where components can be diagnosed and serviced efficiently. After converting the logic into nodes, this is what the node/topic chart looks like:
 
-![node-topic-chart](https://scontent.xx.fbcdn.net/v/t1.15752-0/s417x417/131985316_939937600163939_3356074711472797938_n.png?_nc_cat=100&ccb=2&_nc_sid=58c789&_nc_ohc=DqcodGgGPv8AX-u3UBN&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=cd3d8e8a6ce8b5b253cd56d84b447478&oe=60032609)
+![node-topic-chart](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131985316_939937600163939_3356074711472797938_n.png?_nc_cat=100&ccb=2&_nc_sid=ae9488&_nc_ohc=DqcodGgGPv8AX_bj5WO&_nc_ht=scontent-lax3-1.xx&oh=8ab017832ee17e9da22425350b929a99&oe=600191EE)
 > above: the node/topic layout of the system. Within each node there may be multiple publishers and listeners. 
 
 
