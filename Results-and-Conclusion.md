@@ -6,6 +6,7 @@ After showcase, our group worked a little further on the return trajectory estim
 
 But pictures speak louder than words: here is a video showing our results:
  ![Picture here of youtube video]()
+> Youtube Video of our deliverable.
 
 ## Conclusion
 
