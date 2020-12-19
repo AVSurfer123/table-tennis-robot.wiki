@@ -23,7 +23,7 @@ Once we knew what the logic flow looked like, the next step was to figure out ho
 
 ## Hitting the Ball
 
-From the beginning one of the biggest questions we grappled with is how our software was going to determine an optimal location to hit the ball. Give our time constraints, we also reasoned it was important to make incremental progress, in case we reached the deadline before completing all the project objectives. The fastest way to achieve this incremental progress is to devise a set of milestones. 
+From the beginning one of the biggest questions we grappled with is how our software was going to determine an optimal location to hit the ball. Give our time constraints, we also reasoned it was important to make incremental progress, in case we reached the deadline before completing all the project objectives. The fastest way to achieve this incremental progress is to lay out a set of milestones. 
 
 One such milestone is to have the robot's attached paddle meet the ping pong ball mid-flight. How we approached this problem is to reduce the problem space by estimating where the ball would be on a vertical plane completely covered by the KUKA KR5 arm's reachable workspace. The tradeoff here is that accomplishing this may not bring us closer to implementing complex game strategies where the paddle may intercept the ball at different locations. The second reason why we decided with this approach was because complex game strategies would be best supplemented with an adversary, which was not planned to be included within our timeline. Our decision, however, will allow people to see the fruits of our efforts sooner, especially when showcase comes around.
 
