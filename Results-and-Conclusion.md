@@ -25,7 +25,7 @@ The next steps beyond this project submission is to further develop the software
 
 ## The Bigger Picture
 
-Robotics has often been touted as golden knowledge with the potential to change lives. Our project is an exploration into how an application of our robotics knowledge can be used to make people's lives happier and entertaining. One of the features we were last working on is integration of our software with a Joy-Con controller. This feature opens up the possibility for telepresence, a tool which we now find more useful than ever in the socially distanced times during which this report was written. 
+Our project can be an exploration into how an application of our robotics knowledge can be used to make people's lives happier and entertaining. One of the features we were last working on is integration of our software with a Joy-Con controller. This feature opens up the possibility for telepresence, a tool which we now find more useful than ever in the socially distanced times during which this report was written. 
 
 In consideration of the bigger picture, we acknowledge that while this technology could be beneficial, it can be used in the wrong way, such as using the fast-actuating paddle as a remote-controlled attack weapon. Ways to prevent this misuse requires taking steps to protect the software from bad actors. Once these concerns are resolved, we hope this project will allow the physically separated to interact as if they were together.
  
