@@ -10,7 +10,7 @@ Additionally to help clarify our priorities, we drew out a logic flow diagram fo
 
 ![logic flow](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131996310_389524405671340_9043377117486102690_n.png?_nc_cat=102&ccb=2&_nc_sid=ae9488&_nc_ohc=pkL03lG6wUsAX9F1a-p&_nc_ht=scontent-lax3-1.xx&oh=4fd18300f68c6cd0ff2ccfaa06849f76&oe=6002D729) 
 
-above: logic flow diagram. 
+above: logic flow diagram, which helped us define our priorities of what software to develop first. 
 
 
 
