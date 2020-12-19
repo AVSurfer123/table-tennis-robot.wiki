@@ -11,7 +11,7 @@
     <td><b style="font-size:30px">Title 2</b></td>
  </tr>
  <tr>
-    <td><im src="https://media-exp1.licdn.com/dms/image/C5603AQGCOzLGxgBsAg/profile-displayphoto-shrink_200_200/0/1534963525974?e=1613606400&v=beta&t=-UMLDEOUWE-nRsi7wF7G-4k4JV4etbJGuUbgpabOKoE" alt="Italian Trulli"></td>
+    <td><img src="https://media-exp1.licdn.com/dms/image/C5603AQGCOzLGxgBsAg/profile-displayphoto-shrink_200_200/0/1534963525974?e=1613606400&v=beta&t=-UMLDEOUWE-nRsi7wF7G-4k4JV4etbJGuUbgpabOKoE" alt="Italian Trulli"</img></td>
     <td>Lorem ipsum ...</td>
  </tr>
 </table>
