@@ -29,7 +29,7 @@ The ping-pong ball is a bright orange object, which the group realized could ena
 
 The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. The tuned HSV range to filter the orange ping pong ball are [0,100,100] - [50,255,255] for the lower bound and upper bound respectively.
 
-The ball detection pipeline is implemented in `ball_detection/ball_tracker.py`.
+The ball detection pipeline is implemented in `ball_detection/src/ball_tracker.py`.
 
 ![hsv](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131987806_2044764908993826_4117075480468683903_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=OOzZstCkomYAX_eCrqh&_nc_ht=scontent-lax3-1.xx&oh=fae1d1ea469d7abb2e3acb5d78b691b4&oe=6002DA6C)
 
@@ -37,7 +37,7 @@ The ball detection pipeline is implemented in `ball_detection/ball_tracker.py`.
 
 ## Ball Velocity Filtering
 
-Now that we have an estimate of the ball's pose in world coordinates, we need to estimate the ball's velocity during the trajectory. At the same time, we can filter our position estimate by incorporating the dynamics of the ball falling. We tried using 2 different methods to solve this. These filters are implemented in `ball_detection/velocity_filter.py`.
+Now that we have an estimate of the ball's pose in world coordinates, we need to estimate the ball's velocity during the trajectory. At the same time, we can filter our position estimate by incorporating the dynamics of the ball falling. We tried using 2 different methods to solve this. These filters are implemented in `ball_detection/src/velocity_filter.py`. We also needed to use a custom message to pass information about the ball to our topics, and this definition is at `ball_detection/msg/PosVelTimed.msg`.
 
 ### Exponential Moving Average
 
@@ -80,11 +80,11 @@ Finally, we hooked MoveIt up to `ros_control` by creating a `JointTrajectoryCont
 
 Finally, we use the `move_to_goal` function to plan a trajectory that goes directly to the estimated ball position given by our trajectory prediction node. We execute the trajectory immediately after a good estimate of the ball state is published and the paddle will then wait at the position where the ball would hit the xz-plane. We next calculate the second arm trajectory, called the hit back trajectory, to actually hit the ball to the other side.
 
-We first calculate the hit back orientation of the paddle using a heuristic based on the predicted ball's position and velocity. The code for this is located in `kuka_kr5/planning/src/paddle_angle_dummy.py`. The hit back trajectory is a simple straight line normal to the outward direction of the paddle, with distance and velocity also tuned from the predicted state of the ball. A major challenge we faced is to hit the ball back at the correct timing and make solid contact with the racquet. To properly do this, we utilize the trajectory duration that is produced by the MoveIt planner for the hit back trajectory. We ensure that the hit back trajectory finishes its execution 0.1 seconds after the predicted hit time, and this allows the racquet to have solid contact with the ball throughout the trajectory, and hitting the ball back in over 80% of the scenarios.
+We first calculate the hit back orientation of the paddle using a heuristic based on the predicted ball's position and velocity. The code for this is located in `kuka_kr5/planning/src/paddle_angle_dummy.py`. The hit back trajectory is a simple straight line normal to the outward direction of the paddle, with distance and velocity also tuned from the predicted state of the ball. A major challenge we faced is to hit the ball back at the correct timing and make solid contact with the racquet. To properly do this, we utilize the trajectory duration that is produced by the MoveIt planner for the hit back trajectory. We ensure that the hit back trajectory finishes its execution 0.1 seconds after the predicted hit time, and this allows the racquet to have solid contact with the ball throughout the trajectory, and hitting the ball back in over 80% of the scenarios. The final controls pipeline is located at `kuka_kr5/planning/src/ball_controller.py` which incorporates both `robot_controller.py` and `paddle_angle_dummy.py`.
 
 ## Ball Spawner
 
-To actually spawn in ping pong balls for the robot to hit, we have a ball spawner utility which uses a Gazebo plugin to introduce velocity into our ball model file. The ball spawner is called using a Gazebo ROS service called `spawn_urdf`. The ball starting position and velocities can be manually adjusted from the CLI, or it can be randomized. This ball spawner introduces an element of randomness that enables us to thoroughly test our robotics pipeline with a variety of ball configurations.
+To actually spawn in ping pong balls for the robot to hit, we have a ball spawner utility which uses a Gazebo plugin to introduce velocity into our ball model file. The ball spawner is called using a Gazebo ROS service called `spawn_urdf`. The ball starting position and velocities can be manually adjusted from the CLI, or it can be randomized. This ball spawner introduces an element of randomness that enables us to thoroughly test our robotics pipeline with a variety of ball configurations. This file is located at `kuka_kr5/kuka_kr5_gazebo/src/spawn_ball.py`.
 
 ![boop](https://cdn.fbsbx.com/v/t59.2708-21/131848430_847840679383224_229004347414449372_n.gif?_nc_cat=110&ccb=2&_nc_sid=041f46&_nc_ohc=omeUTQx0OowAX8mJ1fD&_nc_ht=cdn.fbsbx.com&oh=bc4af9c9bb416f8f9b0d9b07ed656dd3&oe=5FDF7426)
 > Pictured: the robot hard at work reacting to randomly-generated balls.
