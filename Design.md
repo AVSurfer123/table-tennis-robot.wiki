@@ -18,8 +18,6 @@ Once we knew what the logic flow looked like, the next step was to figure out ho
 > The node/topic layout of the system. Within each node there may be multiple publishers and listeners. 
 
 
-The first component in our feedback pipeline would be the ball perception. With the rest of the components downstream which depend on the reported position of the ball, the environment was designed in a way to allow for the highest fidelity results. The ping-pong ball is a bright orange object, which the group realized could enable us to use something simple and elegant like HSV filtering to detect the ball. Similar colors on the KUKA KR5 arm were toned down or replaced as to prevent false detections. 
-
 
 
 
