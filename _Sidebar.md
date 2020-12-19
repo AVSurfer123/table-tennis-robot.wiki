@@ -1,4 +1,4 @@
-
+- [Our Team](https://github.com/AVSurfer123/table-tennis-robot/wiki/Our-Team)
 - [Introduction](https://github.com/AVSurfer123/table-tennis-robot/wiki/Introduction)
 - [Design](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
 - [Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation)
