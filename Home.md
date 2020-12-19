@@ -12,9 +12,7 @@ The links in the sidebar will take you to the individual components of the repor
 
 * [Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation)
 
-* Results and Conclusion
-
-* Code Documentation
+* [Results and Conclusion](https://github.com/AVSurfer123/table-tennis-robot/wiki/Results-and-Conclusion)
 
 * [Project Impact Analysis]()
 
