@@ -24,4 +24,4 @@ Our software once completed, can generate kinematic plans to guide a 6-DOF robot
 
 Finally, we also thought this project would be super fun to attempt, and was our main motivation.
 
-[Click here to go to next page](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
+[Click here to go to next page > ](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
