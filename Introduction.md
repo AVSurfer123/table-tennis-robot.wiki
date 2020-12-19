@@ -5,7 +5,7 @@ For our final project for the Fall 2020 offering of the [EECS C106A](https://ucb
 In previous semesters, this project was recognized to be challenging due to the need for fast perception and actuation, which the Baxters 
 would not be able to accommodate. With an option to use a simulator for our project, we saw an opportunity to make many semester's attempts to make the ping-pong playing robot a reality. 
 
-Our project interestingly sits at the intersection of a few of the hottest focus areas in the field of robotics. The most visible application is the opportunity to work with robot arm planning and manipulation. One reason why we chose to use the Kuka KR5 was because it's phyical characteristics resemble those of most real-world robotic arms, so our results may be applicable to other arm models as well. But our robotic arm's motion wouldn't be possible without some sensing. The second focus area is computer vision - our group uses efficient methods to perform image segmentation with an efficiency that rivals some implementations in the field. 
+Our project interestingly sits at the intersection of a few of the hottest focus areas in the field of robotics. The most visible application is the opportunity to work with robot arm planning and manipulation. One reason why we chose to use the Kuka KR5 was because its phyical characteristics resemble those of most real-world robotic arms, so our results may be applicable to other arm models as well. But our robotic arm's motion wouldn't be possible without some sensing. The second focus area is computer vision - our group uses efficient methods to perform image segmentation with an efficiency that rivals implementations in the field. Lastly there's a factor human-machine interaction which we had an opportunity to explore within the project as we plan to write and integrate software to convert Joy-Con controls into robot commands.
 
 ![Kuka KR5](https://scontent.xx.fbcdn.net/v/t1.15752-0/s417x417/131986211_1196290000786593_6202681216286104052_n.png?_nc_cat=110&ccb=2&_nc_sid=58c789&_nc_ohc=RJMih6hhYEUAX-3jneO&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=e136b686987da5f8da35a812f7b86a16&oe=6003E31F)
 
@@ -26,6 +26,6 @@ Our software once completed, can generate kinematic plans to guide a 6-DOF robot
 
 For us, this project will be a good challenge as well. Click the following below to learn more: 
 
--> [Designing the project](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
+-> [Design](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
 
 -> [Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation)
