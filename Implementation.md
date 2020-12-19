@@ -2,7 +2,7 @@ After finalizing the design, we began implementation of our code. Some aspects o
 
 ## ROS and Gazebo Environment
 
-We used an Ubuntu 16.04 virtual machine with ROS Kinetic and Gazebo 7. We used a prebuilt KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We got our table tennis table CAD model from [here](https://grabcad.com/library/ping-pong-table-2) and our table tennis paddle CAD model from [here](https://grabcad.com/library/ping-pong-paddle-2).
+We used an Ubuntu 16.04 virtual machine with ROS Kinetic and Gazebo 7. We used a prebuilt KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We got our table tennis table CAD model from [here](https://grabcad.com/library/ping-pong-table-2) and our table tennis paddle CAD model from [here](https://grabcad.com/library/ping-pong-paddle-2). All these URDFs and our world files can be found in the `kuka_kr5/kuka_kr5_gazebo` package.
 
 
 ## Ball Detection
@@ -21,14 +21,11 @@ The ping-pong ball is a bright orange object, which the group realized could ena
 
 The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. 
 
-The ball detection pipeline is implemented in the following files:
-* ball_detection/ball_tracker.py
-* ball_detection/velocity_filter.py
-* ball_detection/predict.py
+The ball detection pipeline is implemented in `ball_detection/ball_tracker.py`.
 
 ## Ball Velocity Filtering
 
-Now that we have an estimate of the ball's pose in world coordinates, we need to estimate the ball's velocity during the trajectory. At the same time, we can filter our position estimate by incorporating the dynamics of the ball falling. We tried using 2 different methods to solve this.
+Now that we have an estimate of the ball's pose in world coordinates, we need to estimate the ball's velocity during the trajectory. At the same time, we can filter our position estimate by incorporating the dynamics of the ball falling. We tried using 2 different methods to solve this. These filters are implemented in `ball_detection/velocity_filter.py`.
 
 ### Exponential Moving Average
 
@@ -40,6 +37,8 @@ where ![](https://latex.codecogs.com/gif.latex?%5Chat%7Bx%7D) is the estimate of
 Though our EMA was good, we wanted to try using a Kalman filter as its an industry standard estimation algorithm. It acts very similarly to a EMA filter, except now the mixing constant is dynamically changed as a function of the measure variance of our state variables. Importantly, a Kalman filter assumes that we have a linear state space model, which we do, and that the noise in our sensors are Gaussian white noise, which is a reasonable assumption. We use these equations from a wonderful [EECS 126 note](https://inst.eecs.berkeley.edu/~ee126/fa20/notes/kalman.pdf).
 
 ![kalman_equations](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131573259_3836731289713071_2783593548670154353_n.png?_nc_cat=109&ccb=2&_nc_sid=ae9488&_nc_ohc=-6LJpwYiIngAX9FiXPP&_nc_oc=AQm9B94DQrqvfBLrkRoqdV8WaiuCRMfq4BQ2LOV7j8HrGESF6y1dcJUuvtbCrr7pzBY&_nc_ht=scontent-ort2-2.xx&oh=0e9ba8650e928a2570c6507f90cd1cf1&oe=6004D539)
+
+We use [position, velocity] as our state vector and find the appropriate dynamics matrices after discretization, which will be the same as the dynamics from the previous section but written in state space form. ![](https://latex.codecogs.com/gif.latex?A%20%3D%20%5Cbegin%7Bbmatrix%7D1%20%26%20%5CDelta%20t%20%5C%5C%200%20%26%201%20%5Cend%7Bbmatrix%7D) ![](https://latex.codecogs.com/gif.latex?B%20%3D%20%5Cbegin%7Bbmatrix%7D%5Cfrac%7B1%7D%7B2%7Da%5CDelta%20t%5E2%20%5C%5C%20a%20%5CDelta%20t%20%5Cend%7Bbmatrix%7D) ![](https://latex.codecogs.com/gif.latex?C%20%3D%20%5Cbegin%7Bbmatrix%7D%201%20%26%200%20%5C%5C%200%20%26%201%20%5Cend%7Bbmatrix%7D). Finally we chose our covariance matrices for the noise in ![](https://latex.codecogs.com/gif.latex?x) and noise in ![](https://latex.codecogs.com/gif.latex?y) to be ![](https://latex.codecogs.com/gif.latex?%5CSigma_v%20%3D%20.04I) ![](https://latex.codecogs.com/gif.latex?%5CSigma_w%20%3D%20.4I). 
 
 ![trajectory_plot](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131673821_1051797742006335_4593793618424769861_n.png?_nc_cat=106&ccb=2&_nc_sid=ae9488&_nc_ohc=fyn0C5E1bewAX9t4Rkg&_nc_ht=scontent-ort2-2.xx&oh=47dfae19860c3fabae5e70d9cfd58ddd&oe=6004585A)
 
