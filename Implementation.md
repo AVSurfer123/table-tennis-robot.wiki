@@ -2,7 +2,7 @@
 
 * [ROS and Gazebo Environment](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ros-and-gazebo-environment)
 * [Ball Detection](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ball-detection)
-* [Ball Velcoity Filtering](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ball-velocity-filtering)
+* [Ball Velocity Filtering](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ball-velocity-filtering)
 * [Ball Trajectory Prediction](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ball-trajectory-prediction)
 * [Arm Controller](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#arm-controller)
 * [Arm Trajectory Planner](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#arm-trajectory-planner)
