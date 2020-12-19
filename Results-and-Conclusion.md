@@ -5,20 +5,24 @@ Before showcase, we were able to reliably track a randomly-generated ball, plan 
 After showcase, our group worked a little further on the return trajectory estimation, and motion planning for the paddle to  achieve a result which sees us reliably hitting the randomly-generated ping-pong ball to bounce back to the other side of the table. 
 
 But pictures speak louder than words: here is a video showing our results:
+
  ![Picture here of youtube video]()
+
 > Youtube Video of our deliverable.
 
 ## Conclusion
 
-The finished solution met all of our carefully-designed criteria, and we are happy with the results. 
+The finished solution met all of our carefully-considered criteria within the time and physical constraints we've designed around, and we are happy with the results. 
 
-During development we encountered a difficulty which prevented us from successfully actuating the KUKA KR5 arm to intercept the ball. Given we were working in a simulation environment, we modified the joint limits of the arm so it allowed us to move it appropriately. 
+During development, we encountered a difficulty which prevented us from successfully actuating the KUKA KR5 arm to intercept the ball. Given that we were working in a simulation environment, we modified the joint limits of the arm so it allowed us to move it appropriately. 
 
-The next steps beyond this project submission is to further develop the software to be more consistent more varieties of ball configurations, such as handling spin. Another potential idea which we would happily take on would be to set up another robot arm on the other side of the table and have these robot arms play each other. 
+The next steps beyond this project submission is to further develop the software to be more consistent more varieties of ball configurations, such as handling spin. Another potential idea which we would happily take on would be to set up another robot arm on the other side of the table and have these robot arms play each other. This would be a great evaluation into how far we can push our software and with some reinforcement learning (an original goal which was removed due to time constraints), our software might even discover better ways to play table tennis than our limited knowledge affords. 
 
 ## The Bigger Picture
 
-Robotics has often been touted as knowledge with the potential to change lives. Our project is an exploration into how an application of our robotics knowledge can be used to make people's lives happier and entertaining. One of the features we are working on last is integration of our software with a Joy-Con controller. This opens up the possibility for telepresence, a tool which we now find more useful than ever in the socially distanced times during which this report was written. By allowing the physically separated to interact as if they were together, we're taking our baby steps into developing a connected world. 
+Robotics has often been touted as golden knowledge with the potential to change lives. Our project is an exploration into how an application of our robotics knowledge can be used to make people's lives happier and entertaining. One of the features we were last working is integration of our software with a Joy-Con controller. This feature opens up the possibility for telepresence, a tool which we now find more useful than ever in the socially distanced times during which this report was written. 
+
+With a way to convert physical movements into software commands, we have bridged the virtual world with the physical, and the possibilities beyond that are endless. In consideration of the bigger picture, we acknowledge that while this technology could be beneficial, it can be used in the wrong way, such as using the fast-actuating paddle as a remote-controlled attack weapon. Ways to prevent this misuse requires taking steps to protect the software from bad actors. Once these concerns are resolved, we hope this project will allow the physically separated to interact as if they were together - we've taken our first baby steps into developing a connected world. 
  
 
 
