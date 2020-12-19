@@ -16,7 +16,7 @@ The ping-pong ball is a bright orange object, which the group realized could ena
 
 > Up close, the ping pong ball is observed to be a few shades of orange.
 
-The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. The chosen HSV ranges are [0,100,100] for the lower bound and [50,255,255] for the upper bound. 
+The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. The tuned HSV ranges are [0,100,100] for the lower bound and [50,255,255] for the upper bound. 
 
 The ball detection pipeline is implemented in `ball_detection/ball_tracker.py`.
 
