@@ -37,7 +37,11 @@ where ![](https://latex.codecogs.com/gif.latex?%5Chat%7Bx%7D) is the estimate of
 
 ### Kalman Filter
 
+Though our EMA was good, we wanted to try using a Kalman filter as its an industry standard estimation algorithm. It acts very similarly to a EMA filter, except now the mixing constant is dynamically changed as a function of the measure variance of our state variables. Importantly, a Kalman filter assumes that we have a linear state space model, which we do, and that the noise in our sensors are Gaussian white noise, which is a reasonable assumption. We use these equations from a wonderful [EECS 126 note](https://inst.eecs.berkeley.edu/~ee126/fa20/notes/kalman.pdf).
 
+![kalman_equations](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131573259_3836731289713071_2783593548670154353_n.png?_nc_cat=109&ccb=2&_nc_sid=ae9488&_nc_ohc=-6LJpwYiIngAX9FiXPP&_nc_oc=AQm9B94DQrqvfBLrkRoqdV8WaiuCRMfq4BQ2LOV7j8HrGESF6y1dcJUuvtbCrr7pzBY&_nc_ht=scontent-ort2-2.xx&oh=0e9ba8650e928a2570c6507f90cd1cf1&oe=6004D539)
+
+![trajectory_plot](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131673821_1051797742006335_4593793618424769861_n.png?_nc_cat=106&ccb=2&_nc_sid=ae9488&_nc_ohc=fyn0C5E1bewAX9t4Rkg&_nc_ht=scontent-ort2-2.xx&oh=47dfae19860c3fabae5e70d9cfd58ddd&oe=6004585A)
 
 ## Ball Trajectory Prediction
 The purpose of our trajectory estimation function is to have our software try and estimate where the ping pong ball will meet the imaginary plane we had devised in our design phase.
