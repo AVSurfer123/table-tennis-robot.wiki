@@ -7,7 +7,7 @@ would not be able to accommodate. With an option to use a simulator for our proj
 
 ![Kuka KR5](https://scontent.xx.fbcdn.net/v/t1.15752-0/s417x417/131986211_1196290000786593_6202681216286104052_n.png?_nc_cat=110&ccb=2&_nc_sid=58c789&_nc_ohc=RJMih6hhYEUAX-3jneO&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=e136b686987da5f8da35a812f7b86a16&oe=6003E31F)
 
-> Pictured Above: the 6 DOF KUKA KR5 arm, converted into a model for our simulator
+> The 6 DOF KUKA KR5 arm, converted into a model for our simulator
 
 
 Our software once completed, can generate kinematic plans to guide a 6-DOF robotic arm to hit the ball back to the other side of the table. The immediate real world application for this software is as an opponent to a human table tennis player. This can be helpful for table tennis novices looking to improve their skills to table tennis champions who just want a good challenge. With some slight modifications, this software may also play other ball-related sports like tennis or squash.
