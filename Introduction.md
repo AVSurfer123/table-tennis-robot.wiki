@@ -15,3 +15,6 @@ Why our project should be considered end-to-end is because our group had to writ
 Our software once completed, can generate kinematic plans to guide a 6-DOF robotic arm to hit the ball back to the other side of the table. This can be helpful for table tennis novices looking to improve their skills to table tennis champions who just want a good challenge. 
 
 For us, this project will be a good challenge as well. Click the following below to learn more: 
+
+-> [Designing the project](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
+-> [Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation)
