@@ -24,10 +24,14 @@ Now that we have an estimate of the ball's pose in world coordinates, we need to
 ### Exponential Moving Average
 
 We first implemented an exponential moving average filter for both the predicted position and predicted velocity. An EMA filter does the following ![](https://latex.codecogs.com/gif.latex?%5Chat%7Bx%7D_%7Bn%7D%20%3D%20%5Calpha%20*f%28%5Chat%7Bx%7D_%7Bn-1%7D%2C%20t%29%20&plus;%20%281-%5Calpha%29*x_%7Bn%7D)
-where ![](https://latex.codecogs.com/gif.latex?%5Chat%7Bx%7D) is the estimate of the current value, ![](https://latex.codecogs.com/gif.latex?f) is the dynamics function for our system, ![](https://latex.codecogs.com/gif.latex?x) is our new observation, and ![](https://latex.codecogs.com/gif.latex?%5Calpha) is a mixing constant. We used standard ballistic equations to implement the dynamics of the ball into our equation, so our estimated next position becomes ![](https://latex.codecogs.com/gif.latex?x%20%3D%20x_0%20&plus;%20v_0t%20&plus;%20%5Cfrac%7B1%7D%7B2%7Dat%5E2) and our estimated velocity becomes ![](https://latex.codecogs.com/gif.latex?v%20%3D%20v_0t%20&plus;%20at). The mixing constant is a hyperparameter that determines how much to rely on the previous filtered observation versus how much to rely on the dynamics and we chose [.15, .15, .25] for x,y,z directions respectively.
+where ![](https://latex.codecogs.com/gif.latex?%5Chat%7Bx%7D) is the estimate of the current value, ![](https://latex.codecogs.com/gif.latex?f) is the dynamics function for our system, ![](https://latex.codecogs.com/gif.latex?x) is our new observation, and ![](https://latex.codecogs.com/gif.latex?%5Calpha) is a mixing constant. We used standard ballistic equations to implement the dynamics of the ball into our equation, so our estimated next position becomes ![](https://latex.codecogs.com/gif.latex?x%20%3D%20x_0%20&plus;%20v_0t%20&plus;%20%5Cfrac%7B1%7D%7B2%7Dat%5E2) and our estimated velocity becomes ![](https://latex.codecogs.com/gif.latex?v%20%3D%20v_0t%20&plus;%20at). The mixing constant is a hyperparameter that determines how much to rely on the previous filtered observation versus how much to rely on the dynamics and we chose [.15, .15, .25] for x,y,z directions respectively. This filter worked really well, mostly due to the pose from the ball detection node being very close estimate of the ground truth pose. An example trajectory is shown below. 
+
+### Kalman Filter
+
+
 
 ## Ball Trajectory Prediction
-![ashwin_doesnt_this_topic_exists]()
+![]()
 
 ## Arm Controller
 ![tuning](https://cdn.fbsbx.com/v/t59.2708-21/132020254_233134904837817_6438213171166511467_n.gif?_nc_cat=107&ccb=2&_nc_sid=041f46&_nc_ohc=bfn-Fw0XW1oAX9YecxW&_nc_ht=cdn.fbsbx.com&oh=feb2deb1c53114b8e10e84452b777979&oe=5FDF10D5)
