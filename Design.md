@@ -8,7 +8,7 @@ Fortunately because we chose to build our project entirely in simulation, we wer
 
 Additionally to help clarify our priorities, we drew out a logic flow diagram for how we intended our robot to operate. With the robot's order of operations clearly defined we could figure out the ordering of the development of our software components. 
 
-![logic flow](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/132009630_773264946558773_3533006092842612887_n.png?_nc_cat=102&ccb=2&_nc_sid=ae9488&_nc_ohc=Q-UQ_yhOe4IAX8qvvNW&_nc_ht=scontent-lax3-1.xx&oh=71ac5dcb65f20fbb2ceb25d722611426&oe=6004D040) 
+![logic flow](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131996310_389524405671340_9043377117486102690_n.png?_nc_cat=102&ccb=2&_nc_sid=ae9488&_nc_ohc=pkL03lG6wUsAX9F1a-p&_nc_ht=scontent-lax3-1.xx&oh=4fd18300f68c6cd0ff2ccfaa06849f76&oe=6002D729) 
 
 above: logic flow diagram. 
 
