@@ -1,13 +1,12 @@
 ## Results
 
-Before showcase, we were able to reliably track a randomly-generated ball, plan a trajectory to move the arm in an interception position, and actuate the arm to meet the ball right when it reaches the edge of the table on the robot's side. However, it was unable to hit the ball back.
+Before the project showcase, we were able to reliably track a randomly-generated ball, plan a trajectory to move the arm in an interception position, and actuate the arm to meet the ball right when it reaches the edge of the table on the robot's side. However, it was unable to hit the ball back.
 
-After showcase, our group worked a little further on the return trajectory and motion planning for the paddle to  achieve a result which sees us reliably hitting the randomly-generated ping-pong ball to bounce back to the other side of the table.
+After the project showcase, our group worked a little further on the return trajectory and motion planning for the paddle to  achieve a result which sees us reliably hitting the randomly-generated ping-pong ball to bounce back to the other side of the table.
 
 But pictures speak louder than words, here is a video showing our final results:
 
- ![Picture here of youtube video](https://youtu.be/GxRQ8e-4SoA)
-
+[![Robot](http://img.youtube.com/vi/GxRQ8e-4SoA/0.jpg)](https://www.youtube.com/watch?v=GxRQ8e-4SoA)
 ## Conclusion
 
 The finished solution met all of our carefully-considered criteria within the time and physical constraints we've designed around, and we are happy with the results. 
