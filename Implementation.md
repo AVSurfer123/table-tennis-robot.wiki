@@ -2,8 +2,9 @@ After finalizing the design, we began implementation of our code. Some aspects o
 
 ## ROS and Gazebo Environment
 
-We used an Ubuntu 16.04 virtual machine with ROS Kinetic and Gazebo 7. We used a prebuilt KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We got our table tennis table CAD model from [here](https://grabcad.com/library/ping-pong-table-2) and our table tennis paddle CAD model from [here](https://grabcad.com/library/ping-pong-paddle-2). All these URDFs and our world files can be found in the `kuka_kr5/kuka_kr5_gazebo` package.
+We used an Ubuntu 16.04 virtual machine with ROS Kinetic and Gazebo 7. We used a prebuilt 6-DoF KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We got our table tennis table CAD model from [here](https://grabcad.com/library/ping-pong-table-2) and our table tennis paddle CAD model from [here](https://grabcad.com/library/ping-pong-paddle-2). All the robot URDFs are in the `kuka_kr5/kr5_description` package and our Gazebo model and world files can be found in the `kuka_kr5/kuka_kr5_gazebo` package.
 
+![kr5](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-0/p480x480/131602596_140747894295320_2753530927229907590_n.png?_nc_cat=109&ccb=2&_nc_sid=ae9488&_nc_ohc=70dKNx6XassAX-JmxCG&_nc_ht=scontent-ort2-2.xx&_nc_tp=30&oh=5b2a00c59ad695957ce580374cfc1690&oe=60047086)
 
 ## Ball Detection
 
@@ -51,16 +52,17 @@ The input of this portion of the software is the filtered ball pose velocities. 
 > Predicted trajectory using filtered results from our vision-based ball detection node.
 
 
-
 ## Arm Controller
-![tuning](https://cdn.fbsbx.com/v/t59.2708-21/132020254_233134904837817_6438213171166511467_n.gif?_nc_cat=107&ccb=2&_nc_sid=041f46&_nc_ohc=bfn-Fw0XW1oAX9YecxW&_nc_ht=cdn.fbsbx.com&oh=feb2deb1c53114b8e10e84452b777979&oe=5FDF10D5)
-> Pictured: the team tuning control values.
+
+Now that we know where the ball is going to be, we need to move the arm there. We use the standard [`ros_control`](http://wiki.ros.org/ros_control) framework to simulate the hardware interface on the robot. We use the `PositionJointInterface` along with a PID controller with manual gains to be able to set the position of any joint on the robot.
+
+
 ## Arm Trajectory Planner
 
 
 ## Ball Spawner
 
-The ball spawner utility uses a gazbo plugin to introduce velocity into our ball model file. The ball spawner is called using a gazebo rosservice called spawn_urdf. The ball starting position and velocities can be manually adjusted, or it can be randomized. This ball spawner introduces an element of randomness that enables us to thoroughly test our robotics software pipeline with a variety of ball configurations.
+The ball spawner utility uses a Gazebo plugin to introduce velocity into our ball model file. The ball spawner is called using a Gazebo ROS service called `spawn_urdf`. The ball starting position and velocities can be manually adjusted, or it can be randomized. This ball spawner introduces an element of randomness that enables us to thoroughly test our robotics software pipeline with a variety of ball configurations.
 
 ![boop](https://cdn.fbsbx.com/v/t59.2708-21/131848430_847840679383224_229004347414449372_n.gif?_nc_cat=110&ccb=2&_nc_sid=041f46&_nc_ohc=omeUTQx0OowAX8mJ1fD&_nc_ht=cdn.fbsbx.com&oh=bc4af9c9bb416f8f9b0d9b07ed656dd3&oe=5FDF7426)
 > Pictured: the robot hard at work reacting to randomly-generated balls.
