@@ -1,6 +1,4 @@
-# This is where the fun begins. 
-
-We will describe each portion of our implementation in detail.
+We will describe each portion of our implementation in detail, in approximately what sequential order they are used in the end-to-end pipeline.
 
 ## ROS and Gazebo Environment
 
