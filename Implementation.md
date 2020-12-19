@@ -14,6 +14,16 @@ We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuilt KUK
 
 ## Ball Velocity Filtering
 
+Now that we have an estimate of the ball's pose in world coordinates, we need to estimate the ball's velocity. At the same time, we can filter our position estimate by incorporating the dynamics of the ball falling. We tried using 2 different methods to solve this.
+
+### Exponential Moving Average
+
+We first implemented an exponential moving average filter for both the predicted position and predicted velocity. An EMA filter does the following
+
+![ema](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131264571_818678852315389_8558657211410441400_n.png?_nc_cat=105&ccb=2&_nc_sid=ae9488&_nc_ohc=TXRhuh8KIscAX9I7wmo&_nc_ht=scontent-ort2-2.xx&oh=58dd7b9e0329ad9d27682f1e3452c8e4&oe=600399AB)
+
+where EMA[-1] is the estimate of the current value and p is our new observation. To implement the dynamics of the ball into our equation, our estimated next position becomes ![](https://latex.codecogs.com/gif.latex?x%20%3D%20x_0%20&plus;%20v_0t%20&plus;%20%5Cfrac%7B1%7D%7B2%7Dat%5E2) and our estimated velocity becomes ![](https://latex.codecogs.com/gif.latex?v%20%3D%20v_0t%20&plus;%20at).
+
 ## Ball Trajectory Prediction
 
 ## Arm Controller
