@@ -9,7 +9,7 @@ would not be able to accommodate.
 
 _pictured above: the 6 DOF KUKA KR5 arm, converted into a model for our simulator_
 
-Why our project should be considered end-to-end is because our group had to write software for every aspect. Here is a list of what we accomplished on our way to develop the best ping pong player in the world.
+Why our project should be considered end-to-end is because our group had to write software for every aspect. We started with a [generic KUKA KR5 gazebo model](https://github.com/CesMak/kuka_arm). Everything afterward was done by our team. Here is a list of what we accomplished on our way to develop the best ping pong player in the world.
 
 * outfitting the KUKA KR5 model with a table tennis paddle, and creating a custom ROS environment
 * developing a ball tracking algorithm to estimate the ball pose using HSV filtering and blob detection.
