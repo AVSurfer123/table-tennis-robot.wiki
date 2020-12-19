@@ -1,4 +1,4 @@
-We will describe each portion of our implementation in detail, in approximately what sequential order they are used in the end-to-end pipeline.
+After finalizing the design, we began implementation of our code. Some aspects of the project were well-covered by the design, and some parts turned out to behave a little differently than expected during implementation. We will describe each portion of our implementation in detail, in approximately what sequential order they are used in the end-to-end pipeline.
 
 ## ROS and Gazebo Environment
 
