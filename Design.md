@@ -20,9 +20,6 @@ Once we knew what the logic flow looked like, the next step was to figure out ho
 
 The first component in our feedback pipeline would be the ball perception. With the rest of the components downstream which depend on the reported position of the ball, the environment was designed in a way to allow for the highest fidelity results. The ping-pong ball is a bright orange object, which the group realized could enable us to use something simple and elegant like HSV filtering to detect the ball. Similar colors on the KUKA KR5 arm were toned down or replaced as to prevent false detections. 
 
-![hsv](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131987806_2044764908993826_4117075480468683903_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=OOzZstCkomYAX_eCrqh&_nc_ht=scontent-lax3-1.xx&oh=fae1d1ea469d7abb2e3acb5d78b691b4&oe=6002DA6C)
-
-> The HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.**
 
 
 
