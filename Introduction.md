@@ -3,6 +3,7 @@
 We set out to develop end-to-end software in the gazebo simulator which will control a KUKA KR5 arm to play a game of ping pong. 
 
 ![Kuka KR5](https://scontent.xx.fbcdn.net/v/t1.15752-0/s417x417/131986211_1196290000786593_6202681216286104052_n.png?_nc_cat=110&ccb=2&_nc_sid=58c789&_nc_ohc=RJMih6hhYEUAX-3jneO&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=e136b686987da5f8da35a812f7b86a16&oe=6003E31F)
+
 _pictured above: the 6 DOF KUKA KR5 arm._
 
 In previous semesters, this project was recognized to be challenging due to the need for fast perception and actuation, which the Baxters would not be able to accommodate. 
