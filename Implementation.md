@@ -26,5 +26,3 @@ We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuilt KUK
 
 Besides our personal computers loaded with an Ubuntu 16.04 virtual image, the only other hardware we used was a Nintendo Joy-Con controller. Our original goal was to serve the ball by a human flicking a Joy-Con, and have the robot return it. However, we faced some issues with Joy-Con drivers as well as its noisy acceleration sensors which we weren't able to solve in time.
 
-
-Why our project should be considered end-to-end is because our group had to write software for almost every aspect. We started with a [generic KUKA KR5 gazebo model implementation](https://github.com/CesMak/kuka_arm). From there, we modified the implementation to support table-tennis games, wrote code for ball perception, trajectory estimation, and return trajectory generation. The return trajectory was then passed was fed into the moveit controller to actuate the KUKA KR5. 
