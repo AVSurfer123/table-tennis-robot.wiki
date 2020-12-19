@@ -7,6 +7,7 @@
 * [Arm Controller](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#arm-controller)
 * [Arm Trajectory Planner](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#arm-trajectory-planner)
 * [Ball Spawner](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#ball-spawner)
+* [Joy-Con Spawner](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation#joycon-spawner)
 
 After finalizing the design, we began implementation of our code. Some aspects of the project were well-covered by the design, and some parts turned out to behave a little differently than expected during implementation. We will describe each portion of our implementation in detail, in approximately what sequential order they are used in the end-to-end pipeline.
 
@@ -78,7 +79,7 @@ The ball spawner utility uses a Gazebo plugin to introduce velocity into our bal
 ![boop](https://cdn.fbsbx.com/v/t59.2708-21/131848430_847840679383224_229004347414449372_n.gif?_nc_cat=110&ccb=2&_nc_sid=041f46&_nc_ohc=omeUTQx0OowAX8mJ1fD&_nc_ht=cdn.fbsbx.com&oh=bc4af9c9bb416f8f9b0d9b07ed656dd3&oe=5FDF7426)
 > Pictured: the robot hard at work reacting to randomly-generated balls.
 
-### JoyCon Spawner
+### Joy-Con Spawner
 
 Our original goal was to serve the ball by a human flicking a Joy-Con, and have the robot return it. However, we faced some issues with Joy-Con drivers as well as its noisy acceleration sensors which we weren't able to solve in time.
 
