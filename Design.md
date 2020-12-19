@@ -18,7 +18,7 @@ Once we knew what the logic flow looked like, the next step was to figure out ho
 > The node/topic layout of the system. Within each node there may be multiple publishers and subscribers 
 
 
-![design_plane](https://scontent.xx.fbcdn.net/v/t1.15752-0/p206x206/132010782_243889830494677_2778841775455330117_n.png?_nc_cat=101&ccb=2&_nc_sid=58c789&_nc_ohc=JL8ho0RpaDYAX_v3TUg&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=4949de6f60811e9883e5c5827100568a&oe=60029524)
+![design_plane](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/132010782_243889830494677_2778841775455330117_n.png?_nc_cat=101&ccb=2&_nc_sid=ae9488&_nc_ohc=JL8ho0RpaDYAX_WtFiF&_nc_ht=scontent-lax3-1.xx&oh=6daf296c6702fe5024ca729e56840588&oe=6003FB92)
 
 
 
