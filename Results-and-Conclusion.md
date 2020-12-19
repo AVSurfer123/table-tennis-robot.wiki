@@ -4,7 +4,7 @@ Before showcase, we were able to reliably track a randomly-generated ball, plan 
 
 After showcase, our group worked a little further on the return trajectory estimation, and motion planning for the paddle to  achieve a result which sees us reliably hitting the randomly-generated ping-pong ball to bounce back to the other side of the table. 
 
-But pictures speak louder than words: here is a video showing our results:
+But pictures speak louder than words, here is a video showing our results:
 
  ![Picture here of youtube video]()
 
