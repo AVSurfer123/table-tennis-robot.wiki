@@ -6,7 +6,7 @@ After showcase, our group worked a little further on the return trajectory and m
 
 But pictures speak louder than words, here is a video showing our final results:
 
- ![Picture here of youtube video]()
+ ![Picture here of youtube video](https://youtu.be/GxRQ8e-4SoA)
 
 ## Conclusion
 
