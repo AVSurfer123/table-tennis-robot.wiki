@@ -4,7 +4,7 @@ We will describe each portion of our implementation in detail.
 
 ## ROS and Gazebo Environment
 
-We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuild KUKA KR5 Gazebo model from [this repo](https://github.com/CesMak/kuka_arm).
+We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuilt KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We used a 
 
 Besides our personal computers loaded with an Ubuntu 16.04 virtual image, the only other hardware we used was a Nintendo Joy-Con controller. 
 
