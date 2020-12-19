@@ -8,13 +8,13 @@ We used an Ubuntu 16.04 virtual machine with ROS Kinetic and Gazebo 7. We used a
 
 ## Ball Detection
 
-![hsv](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131987806_2044764908993826_4117075480468683903_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=OOzZstCkomYAX_eCrqh&_nc_ht=scontent-lax3-1.xx&oh=fae1d1ea469d7abb2e3acb5d78b691b4&oe=6002DA6C)
-
-> The HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.**
-
 The first component in our feedback pipeline would be the ball perception. With the rest of the components downstream which depend on the reported position of the ball, it was critical, especially in the early stages of the project, to have the ball detector working accurately so any problems can be better diagnosed. 
 
 The ping-pong ball is a bright orange object, which the group realized could enable us to use something simple and elegant like HSV filtering to detect the ball. During the design phase, the environment was planned in a way to allow for the highest fidelity results, but an unexpected difficulty that we didn't account for was that our orange-colored KUKA KR5 arm may occasionally interfere with software tuned to detect a similarly orange-colored ball. Similar colors on the KUKA KR5 arm were toned down or replaced as to prevent false detections. 
+
+![hsv](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131987806_2044764908993826_4117075480468683903_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=OOzZstCkomYAX_eCrqh&_nc_ht=scontent-lax3-1.xx&oh=fae1d1ea469d7abb2e3acb5d78b691b4&oe=6002DA6C)
+
+> The HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.**
 
 ![ball](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/132038981_397165461388797_8223731812956562198_n.png?_nc_cat=103&ccb=2&_nc_sid=ae9488&_nc_ohc=5QM4utjEkvwAX-ZbNFV&_nc_ht=scontent-lax3-1.xx&oh=4c92df3a7159d070c82a77e39587f5cc&oe=5FDEA571)
 
@@ -44,12 +44,14 @@ We use [position, velocity] as our state vector and find the appropriate dynamic
 ![trajectory_plot](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131673821_1051797742006335_4593793618424769861_n.png?_nc_cat=106&ccb=2&_nc_sid=ae9488&_nc_ohc=fyn0C5E1bewAX9t4Rkg&_nc_ht=scontent-ort2-2.xx&oh=47dfae19860c3fabae5e70d9cfd58ddd&oe=6004585A)
 
 ## Ball Trajectory Prediction
-The purpose of our trajectory estimation function is to have our software try and estimate where the ping pong ball will meet the imaginary plane we had devised in our design phase.
+The purpose of our trajectory estimation function is to have our software try and estimate where the ping pong ball will meet the xz-plane in front of the robot.
 
-The input of this portion of the software is the filtered ball pose velocities. We use dynamics equations to simulate a trajectory given the information, and the points are then extrapolated to where it meets the imaginary plane. The output topic from this node describes where the software thinks the ping pong ball should meet the paddle.
+The input of this portion of the software is the estimation of the ball positions and velocities along with time stamps. To predict the trajectory of the ball, we use a simple ballistic model that considered only the gravity and the coefficient of restitution. The spin and the aerodynamics of the ball is not included, as they are difficult to implement in both the simulator and the prediction algorithm. 
+
+The model will simulate the trajectory, and the points are then extrapolated to where it meets the imaginary plane. The output is the predicted position on the plane, as well as its velocity and the predicted reaching time stamp. We use these information to generate the hit back velocity and the time to hit.
 
 ![pred_traj](https://scontent-lax3-2.xx.fbcdn.net/v/t1.15752-9/132034576_3912483848763960_8633091570370032076_n.png?_nc_cat=106&ccb=2&_nc_sid=ae9488&_nc_ohc=co3IWQtlX70AX_k67Pi&_nc_ht=scontent-lax3-2.xx&oh=f8012deb085278c257053ccaeb68d900&oe=60026C2F)
-> Predicted trajectory using filtered results from our vision-based ball detection node.
+> Predicted trajectory and end position using filtered results from our vision-based ball detection node.
 
 
 ## Arm Controller
