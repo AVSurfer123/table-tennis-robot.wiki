@@ -48,10 +48,10 @@ The input of this portion of the software is the filtered ball pose velocities. 
 
 ## Ball Spawner
 
-![boop](https://cdn.fbsbx.com/v/t59.2708-21/131848430_847840679383224_229004347414449372_n.gif?_nc_cat=110&ccb=2&_nc_sid=041f46&_nc_ohc=omeUTQx0OowAX8mJ1fD&_nc_ht=cdn.fbsbx.com&oh=bc4af9c9bb416f8f9b0d9b07ed656dd3&oe=5FDF7426)
-> Pictured: the team hard at work testing the return trajectory over randomly-generated balls.
-
 The ball spawner utility uses a gazbo plugin to introduce velocity into our ball model file. The ball spawner is called using a gazebo rosservice called spawn_urdf. The ball starting position and velocities can be manually adjusted, or it can be randomized. This ball spawner introduces an element of randomness that enables us to thoroughly test our robotics software pipeline with a variety of ball configurations.
+
+![boop](https://cdn.fbsbx.com/v/t59.2708-21/131848430_847840679383224_229004347414449372_n.gif?_nc_cat=110&ccb=2&_nc_sid=041f46&_nc_ohc=omeUTQx0OowAX8mJ1fD&_nc_ht=cdn.fbsbx.com&oh=bc4af9c9bb416f8f9b0d9b07ed656dd3&oe=5FDF7426)
+> Pictured: the robot hard at work reacting to randomly-generated balls.
 
 ### JoyCon Spawner
 
