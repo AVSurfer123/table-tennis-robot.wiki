@@ -8,6 +8,6 @@
 <table border="0">
  <tr>
     <td><img src="https://media-exp1.licdn.com/dms/image/C5603AQGCOzLGxgBsAg/profile-displayphoto-shrink_200_200/0/1534963525974?e=1613606400&v=beta&t=-UMLDEOUWE-nRsi7wF7G-4k4JV4etbJGuUbgpabOKoE" alt="Italian Trulli"</img></td>
-    <td>Lorem ipsum ...</td>
+    <td>Our lord and savior Ashwin Vangipuram hails from the great country of Ashwinistan.</td>
  </tr>
 </table>
