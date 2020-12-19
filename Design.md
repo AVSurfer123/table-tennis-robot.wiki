@@ -8,7 +8,7 @@ Fortunately because we chose to build our project entirely in simulation, we wer
 
 Additionally to help clarify our priorities, we drew out a logic flow diagram for how we intended our robot to operate. With the robot's order of operations clearly defined we could figure out the ordering of the development of our software components. 
 
-![logic flow](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-0/p480x480/132142993_179217587262718_6181049826838600479_n.png?_nc_cat=107&ccb=2&_nc_sid=ae9488&_nc_ohc=ZICqxvf8YK0AX_piDnd&_nc_ht=scontent-ort2-2.xx&_nc_tp=30&oh=dae39f898fcb2fbf3247e4692a6c97f1&oe=60048439) 
+![logic flow](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-0/p480x480/131263019_836189253848869_2668456491595085018_n.png?_nc_cat=103&ccb=2&_nc_sid=ae9488&_nc_ohc=KzWY16K8N5sAX94Yzdz&_nc_ht=scontent-ort2-2.xx&_nc_tp=30&oh=3cd91683c17fc9bc55e6a759b30f2ccc&oe=6001D774) 
 
 > Our logic flow diagram for implementing the ball controller
 
