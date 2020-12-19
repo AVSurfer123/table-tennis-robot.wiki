@@ -10,7 +10,7 @@ Additionally to help clarify our priorities, we drew out a logic flow diagram fo
 
 ![logic flow](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131996310_389524405671340_9043377117486102690_n.png?_nc_cat=102&ccb=2&_nc_sid=ae9488&_nc_ohc=pkL03lG6wUsAX9F1a-p&_nc_ht=scontent-lax3-1.xx&oh=4fd18300f68c6cd0ff2ccfaa06849f76&oe=6002D729) 
 
-> Our logic flow diagram for implementing the ball controller **
+> Our logic flow diagram for implementing the ball controller
 
 Once we knew what the logic flow looked like, the next step was to figure out how to break down the codebase into nodes and topics. The general rule of thumb is there should be only one point of failure within each node. If there is enough potential for a section of code to need a topic for debugging, it should be a component by itself. This is modeled after some production systems in the industry where components can be diagnosed and serviced efficiently. After converting the logic into nodes, this is what the node/topic chart looks like:
 
