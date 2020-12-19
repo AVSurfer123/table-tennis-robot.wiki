@@ -23,11 +23,8 @@ Now that we have an estimate of the ball's pose in world coordinates, we need to
 
 ### Exponential Moving Average
 
-We first implemented an exponential moving average filter for both the predicted position and predicted velocity. An EMA filter does the following
-
-![ema](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131264571_818678852315389_8558657211410441400_n.png?_nc_cat=105&ccb=2&_nc_sid=ae9488&_nc_ohc=TXRhuh8KIscAX9I7wmo&_nc_ht=scontent-ort2-2.xx&oh=58dd7b9e0329ad9d27682f1e3452c8e4&oe=600399AB)
-
-where EMA[-1] is the estimate of the current value and p is our new observation. To implement the dynamics of the ball into our equation, our estimated next position becomes ![](https://latex.codecogs.com/gif.latex?x%20%3D%20x_0%20&plus;%20v_0t%20&plus;%20%5Cfrac%7B1%7D%7B2%7Dat%5E2) and our estimated velocity becomes ![](https://latex.codecogs.com/gif.latex?v%20%3D%20v_0t%20&plus;%20at).
+We first implemented an exponential moving average filter for both the predicted position and predicted velocity. An EMA filter does the following ![](https://latex.codecogs.com/gif.latex?%5Chat%7Bx%7D_%7Bn%7D%20%3D%20%5Calpha%20*f%28%5Chat%7Bx%7D_%7Bn-1%7D%2C%20t%29%20&plus;%20%281-%5Calpha%29*x_%7Bn%7D)
+where ![](https://latex.codecogs.com/gif.latex?%5Chat%7Bx%7D) is the estimate of the current value, ![](https://latex.codecogs.com/gif.latex?f) is the dynamics function for our system, ![](https://latex.codecogs.com/gif.latex?x) is our new observation, and ![](https://latex.codecogs.com/gif.latex?%5Calpha) is a mixing constant. We used standard ballistic equations to implement the dynamics of the ball into our equation, so our estimated next position becomes ![](https://latex.codecogs.com/gif.latex?x%20%3D%20x_0%20&plus;%20v_0t%20&plus;%20%5Cfrac%7B1%7D%7B2%7Dat%5E2) and our estimated velocity becomes ![](https://latex.codecogs.com/gif.latex?v%20%3D%20v_0t%20&plus;%20at). The mixing constant is a hyperparameter that determines how much to rely on the previous filtered observation versus how much to rely on the dynamics and we chose [.15, .15, .25] for x,y,z directions respectively.
 
 ## Ball Trajectory Prediction
 ![ashwin_doesnt_this_topic_exists]()
