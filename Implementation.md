@@ -11,7 +11,11 @@ We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuilt KUK
 
 > The HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.**
 
-Ball detection is the first step of our project software pipeline. The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The blob pize; coordinates are then analyzed to determine the approximate center and converted into PointStamped rostopic messages. 
+The first component in our feedback pipeline would be the ball perception. With the rest of the components downstream which depend on the reported position of the ball, it was critical, especially in the early stages of the project, to have the ball detector working accurately so any problems can be better diagnosed. 
+
+The ping-pong ball is a bright orange object, which the group realized could enable us to use something simple and elegant like HSV filtering to detect the ball. During the design phase, the environment was planned in a way to allow for the highest fidelity results, but an unexpected difficulty that we didn't account for was that our orange-colored KUKA KR5 arm may occasionally interfere with software tuned to detect a similarly orange-colored ball. Similar colors on the KUKA KR5 arm were toned down or replaced as to prevent false detections. 
+
+The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The blob pize; coordinates are then analyzed to determine the approximate center and converted into PointStamped rostopic messages. 
 
 ## Ball Velocity Filtering
 
