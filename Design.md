@@ -31,7 +31,7 @@ One such milestone is to have the robot's attached paddle meet the ping pong bal
 
 > A design sketch from the design phase illustrating this vertical plane where the software would attempt to estimate its intersection with the ping pong ball.
 
-[Click here to read about our implementation >](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation)
+[Next: click here to read about our implementation >](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation)
 
 
 
