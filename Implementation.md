@@ -30,7 +30,7 @@ We first implemented an exponential moving average filter for both the predicted
 where EMA[-1] is the estimate of the current value and p is our new observation. To implement the dynamics of the ball into our equation, our estimated next position becomes ![](https://latex.codecogs.com/gif.latex?x%20%3D%20x_0%20&plus;%20v_0t%20&plus;%20%5Cfrac%7B1%7D%7B2%7Dat%5E2) and our estimated velocity becomes ![](https://latex.codecogs.com/gif.latex?v%20%3D%20v_0t%20&plus;%20at).
 
 ## Ball Trajectory Prediction
-
+![ashwin_doesnt_this_topic_exists]()
 ## Arm Controller
 
 ## Arm Trajectory Planner
