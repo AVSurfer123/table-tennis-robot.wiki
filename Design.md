@@ -2,7 +2,9 @@
 
 ![scene](https://lh6.googleusercontent.com/qPv3glFi961-z8HGa0cCuYDLDjNXZXNyVwgea9fZQ1hiCwnF0wx6THC4LVSHvAcWwdXwpSKipbgeO-8H1tP_13bEbJxJmcPhUKPHzGmGGkuqF8b6Am8kDZCHfI_5Krc4JJAhsHCqL-g)
 
-> The design of our environment scene
+> The design of our environment layout.
+
+## Brainstorming
 
 Fortunately because we chose to build our project entirely in simulation, we were not hampered by any expenses or shipping times. Before our group started writing any code, our group met multiple times to define our goals for the project. Our project's desired functionality described in a single sentence, is to build a robot which can proficiently return any ping pong ball given randomized trajectories. Our group was also relatively small with 3 people so we needed to prioritize certain functionalities over nice-to-haves. One planned feature we had to postpone development on was the integration of a Joy-Con controller to allow a human to serve the ball. 
 
@@ -12,7 +14,7 @@ Additionally to help clarify our priorities, we drew out a logic flow diagram fo
 
 > Our logic flow diagram for implementing the ball controller
 
-## System Design
+## Systems Design
 
 Once we knew what the logic flow looked like, the next step was to figure out how to break down the codebase into nodes and topics. The general rule of thumb is there should be only one point of failure within each node. If there is enough potential for a section of code to need a topic for debugging, it should be a component by itself. This is modeled after some production systems in the industry where components can be diagnosed and serviced efficiently. After converting the logic into nodes, this is what the node/topic chart looks like:
 
