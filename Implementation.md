@@ -66,8 +66,7 @@ The model will simulate the trajectory, and the points are then extrapolated to 
 
 ## Arm Controller
 
-Now that we know where the ball is going to be, we need to move the arm there. We use the standard [`ros_control`](http://wiki.ros.org/ros_control) framework to simulate the hardware interface on the robot. We use the `PositionJointInterface` along with a PID controller with manual gains to be able to set the position of any joint on the robot.
-
+Now that we know where the ball is going to be, we need to move the arm there. We use the standard [`ros_control`](http://wiki.ros.org/ros_control) framework to simulate the hardware interface on the robot. We use the `PositionJointInterface` along with a PID controller with manual gains to be able to set the position of any joint on the robot. However, controlling in joint space is not very useful so we need a way to convert this to Cartesian space. To do this, we use the [`MoveIt framework`](http://docs.ros.org/en/kinetic/api/moveit_tutorials/html/index.html) to easily plan in Cartesian space. We used the MoveIt Setup Assistant to generate the boilerplate MoveIt files for our KR5 robot with the tool frame being our table tennis paddle, and is located in `kuka_kr5/kuka_moveit_config`. We hooked MoveIt up to `ros_control` by creating a `JointTrajectoryController` which is used in the backend move group to actuate the motors given a trajectory.
 
 ## Arm Trajectory Planner
 
@@ -81,6 +80,5 @@ The ball spawner utility uses a Gazebo plugin to introduce velocity into our bal
 
 ### JoyCon Spawner
 
-
-Besides our personal computers loaded with an Ubuntu 16.04 virtual image, the only other hardware we used was a Nintendo Joy-Con controller. Our original goal was to serve the ball by a human flicking a Joy-Con, and have the robot return it. However, we faced some issues with Joy-Con drivers as well as its noisy acceleration sensors which we weren't able to solve in time.
+Our original goal was to serve the ball by a human flicking a Joy-Con, and have the robot return it. However, we faced some issues with Joy-Con drivers as well as its noisy acceleration sensors which we weren't able to solve in time.
 
