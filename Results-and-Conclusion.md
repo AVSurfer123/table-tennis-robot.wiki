@@ -17,7 +17,7 @@ But pictures speak louder than words, here are some videos showing our final res
 
 The finished solution met all of our carefully-considered criteria within the time and physical constraints we've designed around, and we are happy with the results. 
 
-During development, we encountered a difficulty which prevented us from successfully actuating the KUKA KR5 arm to intercept the ball. Given that we were working in a simulation environment, we modified the joint limits of the arm so it allowed us to move it appropriately. 
+During development, we encountered a difficulty which prevented us from successfully actuating the KUKA KR5 arm quickly enough to intercept the ball. Given that we were working in a simulation environment, we modified the joint limits of the arm so it allowed us to move it appropriately. 
 
 The next steps beyond this project submission is to further develop the software to be more consistent more varieties of ball configurations, such as handling spin. Another potential idea which we would happily take on would be to set up another robot arm on the other side of the table and have these robot arms play each other. This would be a great evaluation into how far we can push our software and with some reinforcement learning (an original goal which was removed due to time constraints), our software might even discover better ways to play table tennis than our limited knowledge affords. 
 
