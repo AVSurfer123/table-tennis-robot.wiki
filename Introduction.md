@@ -17,9 +17,10 @@ Here is a list of what we accomplished on our journey to develop the best ping p
 * developing a script and extension to generate and shoot ping pong balls with random valid trajectories
 * developing a ball tracking algorithm to estimate the ball pose using HSV filtering and blob detection
 * developing a ball velocity estimation algorithm using kalman filtering 
-* generating an appropriate return trajectory to pass to the IK solver.
+* generating a desired ball return trajectory for the ball using the ball trajectory estimation
+* calculating arm trajectory modifications needed to be fed into the IK solver
 * passing the results to the moveit controller for the KUKA KR5 
-* thoroughly testing the implementation to ensure the entire pipeline is working.
+* thoroughly testing the implementation to ensure the entire pipeline is working
 
 Our software once completed, can generate kinematic plans to guide a 6-DOF robotic arm to hit the ball back to the other side of the table. This can be helpful for table tennis novices looking to improve their skills to table tennis champions who just want a good challenge. 
 
