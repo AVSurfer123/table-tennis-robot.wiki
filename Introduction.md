@@ -23,3 +23,5 @@ Here is a list of what needs to be accomplished on our journey to develop the be
 Our software once completed, can generate kinematic plans to guide a 6-DOF robotic arm to hit the ball back to the other side of the table. The immediate real world application for this software is as an opponent to a human table tennis player. This can be helpful for table tennis novices looking to improve their skills, or for table tennis champions who just want a good challenge. With some modifications, this software may also play other racquet-related sports like tennis or squash.
 
 Finally, we also thought this project would be super fun to attempt, and was our main motivation.
+
+[Click here to go to next page](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
