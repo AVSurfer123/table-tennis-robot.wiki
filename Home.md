@@ -13,4 +13,4 @@ The links in the sidebar will take you to the individual components of the repor
 
 [Next: something like this will be found at the bottom of pages to take you to the next one > ](https://github.com/AVSurfer123/table-tennis-robot/wiki/Introduction)
 
-V and this footer at the bottom is for ease of navigation.
+V _ and this footer at the bottom is for ease of navigation._
