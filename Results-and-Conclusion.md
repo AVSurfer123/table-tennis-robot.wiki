@@ -15,11 +15,11 @@ But pictures speak louder than words, here are some videos showing our final res
 
 ## Conclusion
 
-The finished solution met all of our carefully-considered criteria within the time and physical constraints we've designed around, and we are happy with the results. 
+The finished solution met pretty much all of our criteria within the constraints we've designed around, and we are happy with the results. The only thing we were unable to finish is integrating the JoyCon controller with the simulator to spawn the ball, as we ran out of time and the acceleration readings were being very noisy, making it hard to find the velocity.
 
-During development, we encountered a difficulty which prevented us from successfully actuating the KUKA KR5 arm quickly enough to intercept the ball. Given that we were working in a simulation environment, we modified the joint limit configurations of the arm so it allowed us to speed up the movement of the KUKA KR5 joints. 
+During development, we found that the robot moved very slowly and this made it hard to successfully actuate the KUKA KR5 arm quickly enough to intercept the ball. Given that we were working in a simulation environment, we fixed this by removing the joint limit configurations of the arm so it allowed us to speed up the movement of the KUKA KR5 joints. 
 
-Originally, the default KDL inverse kinematic solver implementation could not find a solution quickly enough to have our paddle meet the ping pong ball in time, so the ball would fly by before the arm could finish actuating to the interception point. We switched our IK solver to the TRAC IK solver implementation, where we observed improved calculation times, and saw an increased rate of interceptions. 
+Along with controlling, originally our MoveIt planning also proved to be too slow for real-time actuation. The default KDL inverse kinematic solver implementation could not find a solution quickly enough to have our paddle meet the ping pong ball in time, so the ball would fly by before the arm could finish actuating to the interception point. We switched our IK solver to the TRAC IK solver implementation, where we observed vastly-improved calculation times, and saw an increased rate of interceptions. 
 
 The next steps beyond this project submission is to further develop the software to be more consistent more varieties of ball configurations, such as handling spin. Another potential idea which we would happily take on would be to set up another robot arm on the other side of the table and have these robot arms play each other. This would be a great evaluation into how far we can push our software and with some reinforcement learning (an original goal which was removed due to time constraints), our software might even discover better ways to play table tennis than our limited knowledge affords. 
 
