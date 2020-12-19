@@ -12,8 +12,6 @@ Hello! This is the report for our EECS 106A Final Project in Fall 2020.
 
 ## Navigation Shortcuts
 
-The links in the sidebar will take you to the individual components of the report ->
-
 [Next: something like this will be found at the bottom of pages to take you to the next one > ](https://github.com/AVSurfer123/table-tennis-robot/wiki/Introduction)
 
 _VV and this footer at the bottom is for ease of navigation._
