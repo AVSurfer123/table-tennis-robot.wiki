@@ -1,4 +1,4 @@
-## Related:
+## Related
 * [Jump to Introduction](https://github.com/AVSurfer123/table-tennis-robot/wiki/Introduction)
 
 * [Jump to Design](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
