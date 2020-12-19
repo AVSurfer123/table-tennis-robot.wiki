@@ -1,0 +1,5 @@
+To move the paddle to the predicted ball position, we use the standard MoveIt Planner for trajectory generation and TRAC inverse kinematics solver to convert world coordinates to joint positions.
+
+In order to increase trajectory velocity, we multiply the velocity of each waypoint by a user demanded motor speed. We execute the trajectory immediately after a good value of the ball state prediction is published. The paddle will then wait at the position where the ball would interfere with the imaginary plane. 
+
+Given the predicted position and velocity of the ball, we manually tune the function that calculates the hit back pose of the paddle. The hit back trajectory is a simple straight line normal to the outward direction of the paddle, with distance and velocity also tune from the predicted state of the ball. The trajectory planned by the MoveIt Planner has a feature that stores the duration of moving. Once the system time reaches the predicted time stamp of the ball minus the trajectory duration, we execute the hit back trajectory to hit the ball back.
