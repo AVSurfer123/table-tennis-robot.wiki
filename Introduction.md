@@ -1,6 +1,6 @@
 # We're glad you're here.
 
-For our final project for the Fall 2020 offering of the [EECS C106A](https://ucb-ee106.github.io/106a-fa20site/) course, we set out to develop end-to-end software in the gazebo simulator which will control a KUKA KR5 arm to play a game of ping pong. 
+For our final project for the Fall 2020 offering of the [EECS C106A](https://ucb-ee106.github.io/106a-fa20site/) course, we set out to develop end-to-end software in the gazebo simulator which will control a KUKA KR5 arm to return any ping pong ball. 
 
 In previous semesters, this project was recognized to be challenging due to the need for fast perception and actuation, which the Baxters 
 would not be able to accommodate. With an option to use a simulator for our project, we saw an opportunity to make many semester's attempts to make the ping-pong playing robot a reality. 
