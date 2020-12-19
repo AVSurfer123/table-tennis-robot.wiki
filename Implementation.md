@@ -2,7 +2,7 @@ After finalizing the design, we began implementation of our code. Some aspects o
 
 ## ROS and Gazebo Environment
 
-We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuilt KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We got our table tennis table CAD model from [here](https://grabcad.com/library/ping-pong-table-2) and our table tennis paddle CAD model from [here](https://grabcad.com/library/ping-pong-paddle-2).
+We used an Ubuntu 16.04 virtual machine with ROS Kinetic and Gazebo 7. We used a prebuilt KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We got our table tennis table CAD model from [here](https://grabcad.com/library/ping-pong-table-2) and our table tennis paddle CAD model from [here](https://grabcad.com/library/ping-pong-paddle-2).
 
 
 ## Ball Detection
