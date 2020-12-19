@@ -1,6 +1,12 @@
 # This is where the fun begins. 
 
-Besides our personal computers loaded with an Ubuntu virtual image, the one other hardware someone on our team needed to own was a Joy-Con controller. 
+We will describe each portion of our implementation in detail.
+
+## ROS and Gazebo Environment
+
+We used an Ubuntu 16.04 virtual machine with ROS Kinetic. We used a prebuild KUKA KR5 Gazebo model from [this repo](https://github.com/CesMak/kuka_arm).
+
+Besides our personal computers loaded with an Ubuntu 16.04 virtual image, the only other hardware we used was a Nintendo Joy-Con controller. 
 
 Why our project should be considered end-to-end is because our group had to write software for almost every aspect. We started with a [generic KUKA KR5 gazebo model implementation](https://github.com/CesMak/kuka_arm). From there, we modified the implementation to support table-tennis games, wrote code for ball perception, trajectory estimation, and return trajectory generation. The return trajectory was then passed was fed into the moveit controller to actuate the KUKA KR5. 
 
