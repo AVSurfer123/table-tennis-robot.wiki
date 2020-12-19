@@ -15,7 +15,7 @@ The first component in our feedback pipeline would be the ball perception. With 
 
 The ping-pong ball is a bright orange object, which the group realized could enable us to use something simple and elegant like HSV filtering to detect the ball. During the design phase, the environment was planned in a way to allow for the highest fidelity results, but an unexpected difficulty that we didn't account for was that our orange-colored KUKA KR5 arm may occasionally interfere with software tuned to detect a similarly orange-colored ball. Similar colors on the KUKA KR5 arm were toned down or replaced as to prevent false detections. 
 
-The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation. 
+The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. 
 
 ## Ball Velocity Filtering
 
@@ -31,6 +31,7 @@ where EMA[-1] is the estimate of the current value and p is our new observation.
 
 ## Ball Trajectory Prediction
 ![ashwin_doesnt_this_topic_exists]()
+![tuning](https://cdn.fbsbx.com/v/t59.2708-21/132020254_233134904837817_6438213171166511467_n.gif?_nc_cat=107&ccb=2&_nc_sid=041f46&_nc_ohc=bfn-Fw0XW1oAX9YecxW&_nc_ht=cdn.fbsbx.com&oh=feb2deb1c53114b8e10e84452b777979&oe=5FDF10D5)
 ## Arm Controller
 
 ## Arm Trajectory Planner
