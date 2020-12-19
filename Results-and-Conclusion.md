@@ -9,10 +9,9 @@ After the project showcase, our group worked a little further on the return traj
 But pictures speak louder than words, here are our videos showing our final results:
 
 [![Robot](http://img.youtube.com/vi/GxRQ8e-4SoA/0.jpg)](https://www.youtube.com/watch?v=GxRQ8e-4SoA)
-> Click the image to watch video!
 
 [![Robot2](http://img.youtube.com/vi/N9P_oq5yUc8/0.jpg)](https://www.youtube.com/watch?v=N9P_oq5yUc8)
-> Click the image to watch another video!
+> Click the images to watch the video!
 
 ## Conclusion
 
