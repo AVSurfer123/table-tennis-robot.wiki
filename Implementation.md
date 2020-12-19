@@ -12,17 +12,17 @@ The first component in our feedback pipeline would be the ball perception. With 
 
 The ping-pong ball is a bright orange object, which the group realized could enable us to use something simple and elegant like HSV filtering to detect the ball. During the design phase, the environment was planned in a way to allow for the highest fidelity results, but an unexpected difficulty that we didn't account for was that our orange-colored KUKA KR5 arm may occasionally interfere with software tuned to detect a similarly orange-colored ball. Similar colors on the KUKA KR5 arm were toned down or replaced as to prevent false detections. 
 
-![hsv](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131987806_2044764908993826_4117075480468683903_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=OOzZstCkomYAX_eCrqh&_nc_ht=scontent-lax3-1.xx&oh=fae1d1ea469d7abb2e3acb5d78b691b4&oe=6002DA6C)
-
-> The HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.**
-
 ![ball](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/132038981_397165461388797_8223731812956562198_n.png?_nc_cat=103&ccb=2&_nc_sid=ae9488&_nc_ohc=5QM4utjEkvwAX-ZbNFV&_nc_ht=scontent-lax3-1.xx&oh=4c92df3a7159d070c82a77e39587f5cc&oe=5FDEA571)
 
 > Up close, the ping pong ball is observed to be a few shades of orange.
 
-The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. 
+The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. The chosen HSV ranges are [0,100,100] for the lower bound and [50,255,255] for the upper bound. 
 
 The ball detection pipeline is implemented in `ball_detection/ball_tracker.py`.
+
+![hsv](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131987806_2044764908993826_4117075480468683903_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=OOzZstCkomYAX_eCrqh&_nc_ht=scontent-lax3-1.xx&oh=fae1d1ea469d7abb2e3acb5d78b691b4&oe=6002DA6C)
+
+> The HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.
 
 ## Ball Velocity Filtering
 
