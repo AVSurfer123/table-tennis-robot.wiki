@@ -18,7 +18,7 @@ The first component in our feedback pipeline would be the ball perception. With 
 
 > above: the HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.**
 
-![node-topic-chart](https://scontent.xx.fbcdn.net/v/t1.15752-0/p206x206/132014436_868302793917718_5361807049500621669_n.png?_nc_cat=108&ccb=2&_nc_sid=58c789&_nc_ohc=e0mEhz4SjhUAX8EkV8I&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=71d766a908c2bb2c5deb2f2a3f69bbef&oe=6002FC6F)
+![node-topic-chart](https://scontent-lax3-2.xx.fbcdn.net/v/t1.15752-9/132034007_139670044414848_3073560584744812910_n.png?_nc_cat=106&ccb=2&_nc_sid=ae9488&_nc_ohc=GiWTxLcI9gYAX_VlVZI&_nc_ht=scontent-lax3-2.xx&oh=86b66b5ac19d503097413b2324d67096&oe=6002C11E)
 
 
 
