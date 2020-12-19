@@ -17,7 +17,7 @@ The ping-pong ball is a bright orange object, which the group realized could ena
 
 The input to the ball detector is a set of two images from the top and side cameras. HSV filtering is performed on these images to filter blobs of pixels whose color resembles that of the ping pong ball. The isolated blob's top right and bottom left coordinates are then averaged to determine the approximate center, and the image coordinates are converted into PointStamped rostopic messages using linear interpolation of the camera's image pixels calibrated relative to the camera's pose in the world frame. 
 
-The ball detection pipeline uses the following files:
+The ball detection pipeline is implemented in the following files:
 * ball_detection/ball_tracker.py
 * ball_detection/velocity_filter.py
 * ball_detection/predict.py
