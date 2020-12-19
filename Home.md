@@ -6,11 +6,15 @@ The links in the sidebar will take you to the individual components of the repor
 
 * [Our Team](https://github.com/AVSurfer123/table-tennis-robot/wiki/Our-Team)
 
-* [Design and Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
+* [Introduction](https://github.com/AVSurfer123/table-tennis-robot/wiki/Introduction)
 
-* Code Documentation
+* [Design](https://github.com/AVSurfer123/table-tennis-robot/wiki/Design)
+
+* [Implementation](https://github.com/AVSurfer123/table-tennis-robot/wiki/Implementation)
 
 * Results and Conclusion
+
+* Code Documentation
 
 * Project Impact Analysis
 
