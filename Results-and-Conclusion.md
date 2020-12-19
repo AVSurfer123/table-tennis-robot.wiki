@@ -1,5 +1,5 @@
 ## Results
-[eureka](https://cdn.fbsbx.com/v/t59.2708-21/131979520_728616854449458_3963046213370304848_n.gif?_nc_cat=107&ccb=2&_nc_sid=041f46&_nc_ohc=olmhsCk9QzUAX_2i2ZO&_nc_ht=cdn.fbsbx.com&oh=da3abe50d86722c03e5636817195ff89&oe=5FDF0F48)
+![eureka](https://cdn.fbsbx.com/v/t59.2708-21/131979520_728616854449458_3963046213370304848_n.gif?_nc_cat=107&ccb=2&_nc_sid=041f46&_nc_ohc=olmhsCk9QzUAX_2i2ZO&_nc_ht=cdn.fbsbx.com&oh=da3abe50d86722c03e5636817195ff89&oe=5FDF0F48)
 > That feeling when it works never gets old..
 
 Before the project showcase, we were able to reliably track a randomly-generated ball, plan a trajectory to move the arm in an interception position, and actuate the arm to meet the ball right when it reaches the edge of the table on the robot's side. However, it was unable to hit the ball back.
