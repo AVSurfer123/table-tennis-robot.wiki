@@ -83,3 +83,4 @@ The ball spawner utility uses a Gazebo plugin to introduce velocity into our bal
 
 Our original goal was to serve the ball by a human flicking a Joy-Con, and have the robot return it. However, we faced some issues with Joy-Con drivers as well as its noisy acceleration sensors which we weren't able to solve in time.
 
+[Click here to read the results and conclusion > ](https://github.com/AVSurfer123/table-tennis-robot/wiki/Results-and-Conclusion)
