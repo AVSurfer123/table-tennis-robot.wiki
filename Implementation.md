@@ -86,7 +86,7 @@ We first calculate the hit back orientation of the paddle using a heuristic base
 
 To actually spawn in ping pong balls for the robot to hit, we have a ball spawner utility which uses a Gazebo plugin to introduce velocity into our ball model file. The ball spawner is called using a Gazebo ROS service called `spawn_urdf`. The ball starting position and velocities can be manually adjusted from the CLI, or it can be randomized. This ball spawner introduces an element of randomness that enables us to thoroughly test our robotics pipeline with a variety of ball configurations. This file is located at `kuka_kr5/kuka_kr5_gazebo/src/spawn_ball.py`.
 
-![boop](https://cdn.fbsbx.com/v/t59.2708-21/131848430_847840679383224_229004347414449372_n.gif?_nc_cat=110&ccb=2&_nc_sid=041f46&_nc_ohc=omeUTQx0OowAX8mJ1fD&_nc_ht=cdn.fbsbx.com&oh=bc4af9c9bb416f8f9b0d9b07ed656dd3&oe=5FDF7426)
+![boop](https://cdn.fbsbx.com/v/t59.2708-21/131848430_847840679383224_229004347414449372_n.gif?_nc_cat=110&ccb=2&_nc_sid=041f46&_nc_ohc=V8-cHtJvrAUAX8IsaJc&_nc_ht=cdn.fbsbx.com&oh=9012923d0368201f1b91bba2a6065362&oe=5FE2BFE6)
 > Pictured: the robot hard at work reacting to randomly-generated balls.
 
 ### Joy-Con Spawner
