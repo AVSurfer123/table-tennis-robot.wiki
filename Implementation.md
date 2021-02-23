@@ -52,7 +52,7 @@ Though our EMA was good, we wanted to try using a Kalman filter as its an indust
 
 We use [position, velocity] as our state vector and find the appropriate dynamics matrices after discretization, which will be the same as the dynamics from the previous section but written in state space form. ![](https://latex.codecogs.com/gif.latex?A%20%3D%20%5Cbegin%7Bbmatrix%7D1%20%26%20%5CDelta%20t%20%5C%5C%200%20%26%201%20%5Cend%7Bbmatrix%7D) ![](https://latex.codecogs.com/gif.latex?B%20%3D%20%5Cbegin%7Bbmatrix%7D%5Cfrac%7B1%7D%7B2%7Da%5CDelta%20t%5E2%20%5C%5C%20a%20%5CDelta%20t%20%5Cend%7Bbmatrix%7D) ![](https://latex.codecogs.com/gif.latex?C%20%3D%20%5Cbegin%7Bbmatrix%7D%201%20%26%200%20%5C%5C%200%20%26%201%20%5Cend%7Bbmatrix%7D). Finally we chose our covariance matrices for the noise in ![](https://latex.codecogs.com/gif.latex?x) and noise in ![](https://latex.codecogs.com/gif.latex?y) to be ![](https://latex.codecogs.com/gif.latex?%5CSigma_v%20%3D%20.04I) and ![](https://latex.codecogs.com/gif.latex?%5CSigma_w%20%3D%20.4I) respectively. However, the Kalman filter doesn't perform any better than the EMA filter, and we think it is due to our original pose estimate (in blue below) already being very close to the ground truth (in teal). 
 
-![trajectory_plot](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-9/131673821_1051797742006335_4593793618424769861_n.png?_nc_cat=106&ccb=2&_nc_sid=ae9488&_nc_ohc=fyn0C5E1bewAX9t4Rkg&_nc_ht=scontent-ort2-2.xx&oh=47dfae19860c3fabae5e70d9cfd58ddd&oe=6004585A)
+![trajectory_plot](https://github.com/AVSurfer123/table-tennis-robot/blob/master/img/tracking.png?raw=true)
 
 ## Ball Trajectory Prediction
 
@@ -64,7 +64,7 @@ The model will simulate the trajectory, and the points are then extrapolated to 
 
 We used a Jupyter notebook to test all our preliminary methods for the ball tracking pipeline, and also to replay ROS Bag files to generate nice visualizations like below. The notebook is at `experiment_data/ball_path_test.ipynb`.
 
-![pred_traj](https://scontent-lax3-2.xx.fbcdn.net/v/t1.15752-9/132034576_3912483848763960_8633091570370032076_n.png?_nc_cat=106&ccb=2&_nc_sid=ae9488&_nc_ohc=co3IWQtlX70AX_k67Pi&_nc_ht=scontent-lax3-2.xx&oh=f8012deb085278c257053ccaeb68d900&oe=60026C2F)
+![pred_traj](https://github.com/AVSurfer123/table-tennis-robot/blob/master/img/filtering.png?raw=true)
 > Predicted trajectory and end position using filtered results from our vision-based ball detection node.
 
 
