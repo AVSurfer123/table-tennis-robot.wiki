@@ -15,7 +15,7 @@ After finalizing the design, we began implementation of our code. Some aspects o
 
 We used an Ubuntu 16.04 virtual machine with ROS Kinetic and Gazebo 7. We used a prebuilt 6-DoF KUKA KR5 Gazebo URDF model from [this repo](https://github.com/CesMak/kuka_arm). We got our table tennis table CAD model from [here](https://grabcad.com/library/ping-pong-table-2) and our table tennis paddle CAD model from [here](https://grabcad.com/library/ping-pong-paddle-2). All the robot URDFs are in the `kuka_kr5/kr5_description` package and our Gazebo model and world files can be found in the `kuka_kr5/kuka_kr5_gazebo` package.
 
-![kr5](https://scontent-ort2-2.xx.fbcdn.net/v/t1.15752-0/p480x480/131670404_1624522777744569_5481496589665147940_n.png?_nc_cat=107&ccb=2&_nc_sid=ae9488&_nc_ohc=hi31E4rPgNoAX-O4rpY&_nc_ht=scontent-ort2-2.xx&_nc_tp=30&oh=b20ad0551c66b1efc608c61fd525cb87&oe=6003250D)
+![kr5](https://github.com/AVSurfer123/table-tennis-robot/blob/master/img/setup.png?raw=true)
 
 ## Ball Detection
 
@@ -23,7 +23,7 @@ The first component in our feedback pipeline would be the ball perception. With 
 
 The ping-pong ball is a bright orange object, which the group realized could enable us to use something simple and elegant like HSV filtering to detect the ball. During the design phase, the environment was planned in a way to allow for the highest fidelity results, but an unexpected difficulty that we didn't account for was that our orange-colored KUKA KR5 arm may occasionally interfere with software tuned to detect a similarly orange-colored ball. Similar colors on the KUKA KR5 arm were toned down or replaced as to prevent false detections. 
 
-![ball](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/132038981_397165461388797_8223731812956562198_n.png?_nc_cat=103&ccb=2&_nc_sid=ae9488&_nc_ohc=5QM4utjEkvwAX-ZbNFV&_nc_ht=scontent-lax3-1.xx&oh=4c92df3a7159d070c82a77e39587f5cc&oe=5FDEA571)
+![ball](https://github.com/AVSurfer123/table-tennis-robot/blob/master/img/hsv.png?raw=true)
 
 > Up close, the ping pong ball is observed to be a few shades of orange.
 
@@ -31,7 +31,7 @@ The input to the ball detector is a set of two images from the top and side came
 
 The ball detection pipeline is implemented in `ball_detection/src/ball_tracker.py`.
 
-![hsv](https://scontent-lax3-1.xx.fbcdn.net/v/t1.15752-9/131987806_2044764908993826_4117075480468683903_n.png?_nc_cat=104&ccb=2&_nc_sid=ae9488&_nc_ohc=OOzZstCkomYAX_eCrqh&_nc_ht=scontent-lax3-1.xx&oh=fae1d1ea469d7abb2e3acb5d78b691b4&oe=6002DA6C)
+![hsv](https://github.com/AVSurfer123/table-tennis-robot/blob/master/img/hsv_pipeline.png?raw=true)
 
 > The HSV pipeline with the results highlighted by drawing a code-generated circle around the detected ball.
 
