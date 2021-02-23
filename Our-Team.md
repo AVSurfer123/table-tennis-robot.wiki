@@ -8,7 +8,7 @@
     <td><h1>Wen Hao Li</h1> Wen Hao is a 4th year Mechanical Engineering major. He worked on our table, paddle, and ball setup in Gazebo. He also helped with the ball velocity filter, and wrote the ball trajectory estimation algorithm.</td>
  </tr>
  <tr>
-    <td><img src="img/wloo" alt="William Picture"</img></td>
+    <td><img src="https://avatars.githubusercontent.com/u/7938012?s=460&u=6313d40be81addfd91739b7a75fef3a96dc14b72&v=4" alt="William Picture"</img></td>
     <td><h1>William Loo</h1> William Loo is a 4th year Computer Science major. He worked on the camera setup in Gazebo and the camera-based ball perception and tracking algorithm.</td>
  </tr>
 </table>
