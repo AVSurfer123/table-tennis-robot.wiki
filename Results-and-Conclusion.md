@@ -4,7 +4,7 @@ Before the project showcase, we were able to reliably track a randomly-generated
 
 After the project showcase, our group worked a further on the return trajectory and motion planning for the paddle to  achieve a result which sees us reliably hitting the randomly generated ping-pong ball back to the other side of the table.
 
-But pictures speak louder than words, here are some videos showing our final results:
+But pictures speak louder than words, here are some videos showing our final results. Please click on the images which will take you to YouTube:
 
 [![Robot](http://img.youtube.com/vi/GxRQ8e-4SoA/0.jpg)](https://www.youtube.com/watch?v=GxRQ8e-4SoA)
 > Click the image to watch the video!
