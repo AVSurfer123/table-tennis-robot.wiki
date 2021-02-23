@@ -6,7 +6,7 @@ In previous semesters, this project was recognized to be challenging due to the 
 
 Our project interestingly sits at the intersection of a few of the hottest focus areas in the field of robotics. The most visible application is the opportunity to work with robot arm planning and manipulation. One reason why we chose to use the Kuka KR5 was because its physical characteristics resemble those of most real-world robotic arms, so our results may be applicable to other arm models as well. But our robotic arm's motion wouldn't be possible without some sensing, which is the second focus area. There was also an opportunity to use efficient methods to perform image segmentation and trajectory estimation to allow for real time planning. Lastly there's a factor human-machine interaction which we had an opportunity to explore within the project as we planed to integrate Joy-Con controls into paddle commands in the simulator.
 
-![Kuka KR5](https://scontent.xx.fbcdn.net/v/t1.15752-0/s417x417/131986211_1196290000786593_6202681216286104052_n.png?_nc_cat=110&ccb=2&_nc_sid=58c789&_nc_ohc=RJMih6hhYEUAX-3jneO&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&_nc_tp=30&oh=e136b686987da5f8da35a812f7b86a16&oe=6003E31F)
+![Kuka KR5](https://github.com/AVSurfer123/table-tennis-robot/blob/master/img/kuka_arm.png?raw=true)
 
 > The 6 DOF KUKA KR5 arm, converted into a model for our simulator
 
