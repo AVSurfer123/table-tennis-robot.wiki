@@ -1,6 +1,6 @@
 <table border="0">
  <tr>
-    <td><img src="ihttps://github.com/AVSurfer123/table-tennis-robot/blob/master/img/avangipuram.png" alt="Ashwin Picture"</img></td>
+    <td><img src="https://github.com/AVSurfer123/table-tennis-robot/blob/master/img/avangipuram.png?raw=true" alt="Ashwin Picture"</img></td>
     <td><h1>Ashwin Vangipuram</h1> Ashwin is a 3rd year Electrical Engineering and Computer Science major. He worked on controls, trajectory planning, and trajectory execution of the robot arm. He also helped with the ball velocity filter. </td>
  </tr>
  <tr>
